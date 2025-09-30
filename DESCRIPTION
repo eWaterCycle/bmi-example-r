@@ -1,0 +1,22 @@
+Package: bmi.example.heat
+Type: Package
+Title: BMI Heat Equation Example in R
+Version: 0.1.0
+Authors@R: c(
+    person("Stefan", "Verhoeven", email = "s.verhoeven@esciencecenter.nl", role = c("aut", "cre")),
+    person("Community Surface Dynamics Modeling System", role = "cph"))
+Description: Port of the bmi-example-python heat equation demo to R. Demonstrates how to
+    wrap a numerical model in the Basic Model Interface using the bmi-r package.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Depends: R (>= 4.0)
+Imports:
+    R6,
+    yaml,
+    bmi
+Suggests:
+    testthat (>= 3.1.0)
+Remotes:
+    eWaterCycle/bmi-r
+Config/testthat/edition: 3
